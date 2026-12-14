@@ -53,7 +53,7 @@ Já no código:
 Depois de publicar no domínio:
 
 1. **Google Search Console**: adicionar o domínio, verificar pelo DNS no Cloudflare e enviar `https://www.horvathfonoaudiologia.com.br/sitemap.xml`.
-2. **Perfil da Empresa no Google** (Google Business Profile): é o que mais pesa para aparecer em buscas como "fonoaudióloga na Vila Mariana". Usar a mesma grafia de nome, telefone e bairros do site e colocar o link do site.
+2. **Perfil da Empresa no Google** (Google Business Profile): é o que mais pesa para aparecer em buscas como "fonoaudióloga na Saúde". Usar a mesma grafia de nome, telefone e bairros do site e colocar o link do site.
 3. **Redirecionar o domínio sem www para o www** no Cloudflare (Rules → Redirect Rules), já que o canonical usa `www`.
 4. Testar os dados estruturados em https://search.google.com/test/rich-results.
 
